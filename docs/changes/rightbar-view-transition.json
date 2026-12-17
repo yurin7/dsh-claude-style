@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-17",
+  "group": "improvements",
+  "order": 0,
+  "external": true,
+  "zh": "右侧栏滑入滑出时为中间栏内容的重新排版加入淡入淡出过渡，并让左侧栏、工具栏在过渡中保持稳定显示",
+  "en": "Crossfade the reflowed conversation while the right sidebar slides in or out, keeping the left sidebar and toolbar visible through the transition"
+}

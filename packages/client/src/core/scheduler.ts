@@ -57,6 +57,7 @@ export interface Handles {
   headerVisibility: FeatureHandle
   headerBand: FeatureHandle
   rightbarFit: FeatureHandle
+  rightbarTransition: FeatureHandle
   sessionPanel: FeatureHandle
   bottomPanelFit: FeatureHandle
   rowSkip: FeatureHandle
